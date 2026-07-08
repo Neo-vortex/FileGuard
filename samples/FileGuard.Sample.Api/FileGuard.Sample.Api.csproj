@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>FileGuard.Sample.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\FileGuard.Core\FileGuard.Core.csproj" />
+    <ProjectReference Include="..\..\src\FileGuard.AspNetCore\FileGuard.AspNetCore.csproj" />
+  </ItemGroup>
+
+</Project>
